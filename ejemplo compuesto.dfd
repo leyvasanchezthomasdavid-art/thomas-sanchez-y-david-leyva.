@@ -1,0 +1,36 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+76
+"Para saber si aprobo o reprobo la materia digite sus 3 notas de el periodo"
+5
+1
+17
+nota1,nota2,nota3
+6
+1
+9
+notafinal
+21
+(nota1+nota2+nota3)/3
+7
+0
+1
+13
+NotaFinal>=60
+4
+1
+38
+"lo sentimos usted reprobo la materia"
+13
+4
+1
+37
+"felicidades usted aprobo la materia"
+13
+1
